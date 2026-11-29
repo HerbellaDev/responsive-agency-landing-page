@@ -1,0 +1,236 @@
+/*ADICIONANDO FONTES*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oi&family=Playwrite+FR+Trad:wght@100..400&display=swap');
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.logo{
+    flex: 20%;
+    margin-left: 10%;
+    text-align: center;
+    /* border: 1px solid red; */
+    text-align: left;
+    
+}
+
+.logo h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(4, 32, 55);
+    font-size: 45px;
+    cursor: default;
+}
+
+
+.navbar{
+    /* border: 1px solid blue; */
+    height: 100px;
+    flex-flow: row wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+
+}
+
+
+
+ .menu{                      /*BARRA DO MENU */
+    flex: 70%;
+    text-align: right;
+    padding: 20px;
+}
+
+.menu a{                     /*LINKS DO MENU */
+        color: rgb(4, 32, 55);
+        text-decoration: none;
+        font-size: 20px;
+        padding: 20px 16px;
+        transition: all 0.5s ease;
+}
+
+.menu a:hover{              /*LINKS DO MENU QUANDO O MOUSE PASSAR SOBRE*/
+    color: rgb(25, 83, 101);
+    border-top: 2px solid rgb(239, 97, 26);
+
+}
+
+#botao{                    /*BOTÃO "FALE CONOSCO" */
+    background-color: rgb(239, 97, 26);
+    padding: 10px 25px;
+    color: white;
+    border-radius: 5px;
+    margin-right: 10%;
+
+    margin-left: 5%;
+}
+
+#botao:hover{             /*BOTÃO "FALE CONOSCO" QUANDO O MOUSE PASSAR SOBRE */
+    border: none;
+    background-color: rgb(18, 54, 82);
+}
+
+.header{                 /*ÁREA DA CHAMADA PRINCIPAL*/
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.headline{                /*TEXTO DA CHAMADA PRINCIPAL */
+    margin-left: 10%;
+    flex: 40%;
+    padding-bottom: 0;
+    /* border: 1px solid black; */
+}
+
+.headline h2{            /*TAG H2 DA CHAMADA PRINCIPAL */
+    font-weight: 900;
+    font-size: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.headline p{               /*PARÁGRAFO ABAIXO DA CHAMADA PRINCIPAL */
+    color: rgb(130, 93, 65);
+    text-align: left;
+    font-size: 18px;
+    font-weight: 200px   ;
+}
+
+
+.img-headline{           /*IMAGEM DA DIREITA DO SITE */
+    margin-top: 100px;
+    margin-right: 10%;
+    flex: 40%;
+    /* border: 1px solid pink; */
+    text-align: center;
+}
+
+
+.contact-btn{           /*BOTÃO DE CONTRATE AGORA */
+    display: inline-block;
+    background-color: rgb(239, 97, 26);
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.5s ease;
+
+}
+
+.contact-btn:hover{     /*BOTÃO DE CONTRATE AGORA  QUANDO O MOUSE ESTIVER SOBRE ELE*/
+    background-color: rgb(18, 54, 82);
+}
+
+.section{              /*BOTÃO DE CONTRATE AGORA  QUANDO O MOUSE ESTIVER SOBRE ELE*/
+    display: inline-block;
+    margin-top: 80px;
+    /* border: 1px solid black; */
+    margin-right: 5%;
+    margin-left: 5%;
+    padding: 5%;
+    text-align: center;
+}
+
+.section h2{          /*TÍTULO DA SEGUNDA PARTE DO SITE*/
+    width: 100%;
+    font-size: 60px;
+    letter-spacing: 2px;
+    margin:0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    color: rgb(4, 32, 55);
+    text-align: center;
+    padding: 5%;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.servicos{          /*ÁREA DOS CARDS*/
+
+    display: inline-block;
+    margin-top: 5%;
+
+}
+
+.card{            /*CARDS*/
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+    margin:1%;
+    margin-top: 0;
+    border: 1px inset rgb(239, 97, 26);
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.25);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.texto-oculto{         /*DEIXANDO O TEXTO PARA QUANDO O MOUSE ESTIVER EM CIMA DOS CARDS OCULTO NORMALMENTE*/
+    display: none;
+}
+
+.card:hover img{      /*FAZENDO A IMAGEM DO CARD SUMIR QUANDO O MOUSE PASSAR POR CIMA DELE*/
+    display: none;
+}
+
+.card:hover .card-text{  /*FAZENDO  O TEXTO PADRÃO SUMIR QUANDO O MOUSE PASSAR POR CIMA DO CARD*/
+    display: none;
+}
+ 
+.card:hover .texto-oculto{  /*FAZENDO O OUTRO TEXTO APARECER */
+    display: block;
+}
+
+.card:hover{                /*MUDANDO AS CONFIGURAÇÕES DO CARD QUANDO O MOUSE ESTIVER POR CIMA DELE*/
+    background-color: rgb(239, 97, 26);
+    color: white;
+    padding: 40px;
+
+
+}
+
+.footer{                          /*RODAPÉ DO SITE*/
+    margin-top: 100px;
+    height: 250px;
+    background-image: linear-gradient(180deg, rgb(48, 82, 93),rgb(19, 43, 46) );
+    text-align: center;
+    border-top: 5px outset rgb(239, 97, 26);
+}
+
+.agencia{                        /*TEXTO DO RODAPÉ*/
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+    font-size: 45px;
+    cursor: default;
+}
+
+.sociais{                           /*ÁREA DOS ÍCONES DE REDES SOCIAIS*/
+    max-width: 80px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: all 0.5s ease;
+    cursor: default;
+}
+
+.sociais img{           /*IMAGENS DOS ÍCONES DE REDES SOCIAIS*/
+    padding-bottom: 10px;
+    transition: all 1.5s ease;
+}
+
+
+
+.sociais:hover img{     /*IMAGENS DOS ÍCONES DE REDES SOCIAIS QUANDO O MOUSE ESTIVER POR CIMA DELE*/
+    width: 70px;
+
+}
